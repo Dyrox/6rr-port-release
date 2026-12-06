@@ -1,0 +1,23 @@
+## v0.1.1 (2026-12-06) — first release
+
+- fix(port): --machine-info without game data exits 1 instead of opening the first start's dialog
+- feat(release): 6rr-port CI builds Windows and macOS and publishes releases to 6rr-port-release
+- feat(port): random per-machine keychip with a machine report, and a game data check that blocks the start
+- feat(port): a first start gets a card number of its own instead of the shared default
+- fix(server): tell players apart behind the VPS proxy (crown lock release freed everyone's)
+- feat(port): the launcher's default server is https://play.dyrox.cat
+- fix(port): build_win.cmd fetches the deps again when stb_truetype.h or the Noto font is missing
+- fix(port): the pause menu's SE play at once instead of piling up for the resume
+- fix(port): 120 Hz bumper view double image: in-between pictures draw from the camera the step matrices really have (eye -R^-1 t, the non-orthonormal 3x3 kept), a camera riding on the car blended in the car's frame on the interpolated car pose; main camera, mirror and the rival marks' camera
+- test(port): 120 Hz smoothness probes: WM_VIEW_LOG 'view world:' (fixed world points, mirror, rival cars per picture, bumper / other view), WM_VIEW_PROBE points, view_anchor_stats.py second differences and --table, smooth120_views.sh (every view mode)
+- docs(port): 120 Hz ghosting: what was drawn at the step, the fixes, before/after anchor numbers and strips, what stays at 60; Frame Rate help names the HUD and far scenery
+- feat(port): sharp text on pictures larger than the stage
+- fix(port): 120 Hz in-between pictures draw the car-bound effects with the car (trails, head halos, after-images, strobes, backfire, sparks, tyre-mark tips, smoke, road shadow), rival marks follow the 3D, StarBlur decays per time, wheel roll unwrapped by speed, scrolling uv at the view position
+- test(port): 120 Hz view probes: WM_VIEW_FORCE (headless pictures between two steps), WM_VIEW_LOG anchor and rival-mark lines
+- feat(port): [window] frame_rate 60 / 120 / display: render-only interpolation between the 60 Hz steps (ViewClock, ReplayPlayer::set_view, render/interp.h); settings Frame Rate row, --frame-rate, perf overlay sim rate; pacer no longer locks 165 Hz to 180
+- feat(port): resolutions in the display's real pixels and a full-frame Hor+ picture
+- fix(port): menu 3D cars give their GPU resources back when replaced mid-screen (GpuPart); quick colour flicking on the new-car colour select ran the image pool out (sokol IMAGE_POOL_EXHAUSTED, stutter, untextured car)
+- docs(port): the menus' mouse, name entry typing, car data setting pages, footer prompt rules and checks; name entry typing hint; scripts/ui/lmd_tree.py
+- feat(flow): the device's glyphs also in message boxes' OK and tutorials' Skip (any layout with the cabinet's key icons; a filter apart from the screens' own); attract Start prompt
+- feat(flow): footer prompts for keys the cabinet's footer leaves out (ghost lists' Back / Remove / Race, time zone's Music; zh-CN), WM_MENU_HINTS=mouse; menu_controls_check data_settings step
+- test(port): menu_controls_check mouse step (a new card to the race by the mouse alone), pointer logs
