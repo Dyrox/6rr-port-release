@@ -1,3 +1,9 @@
+## v0.2.5 (2026-12-06)
+
+- ci(port): compiler caches (ccache / sccache, MSVC /Z7 in CI); artifacts kept 3 days, the symbols as assets of the private repo's release
+- fix(port): versus draws each opponent's own car (model, colours, parts from their status packets) instead of the player's; the sub-centre areas race on the game's no-junction courses (264 / 266), so the route stays on the loaded map
+- fix(port): story races and their cutscenes use the episode's time of day (night episodes were always drawn in daytime)
+
 ## v0.2.4 (2026-12-06)
 
 - feat(port): wheel force feedback like the arcade's (Enma's reactive params -> spring centre, stiffness, damper, kicks; SDL3 haptics) and gamepad rumble (motors and triggers), with settings
