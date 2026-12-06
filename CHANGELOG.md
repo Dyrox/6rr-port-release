@@ -1,3 +1,8 @@
+## v0.1.4 (2026-12-06)
+
+- feat: crash reports: the port writes a report on a crash and sends it to the server; admin page
+- fix(port): a story scene's cars 1..3 are the episode's race rivals, not ACTOR_k
+
 ## v0.1.3 (2026-12-06)
 
 - fix(port): the original Japanese dump passes the data check; zh-CN works on it

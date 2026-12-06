@@ -23,4 +23,10 @@ events); Offline keeps the card on this computer. Online, each start sends the s
 version and folders, the settings and the card number), and the server keeps the time and address of each request.
 Offline nothing is sent.
 
+When wmport crashes (or was force-quit or hung the last time), it writes a crash report in `~/.wmport/`
+(`%USERPROFILE%\.wmport\` on Windows): the error, where in the program it happened, the version, the system, the
+folders, the card number, the machine's random id, the screen and the end of the log. At the next start the report
+goes to the server when playing online; offline wmport asks first (Send / Don't Send) whether to send it to
+`play.dyrox.cat`. `crash_reports = off` under `[network]` in `wmport.ini` keeps the reports on the computer only.
+
 Each package has a `README.txt` with the keys, the settings file and more.
