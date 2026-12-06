@@ -1,3 +1,8 @@
+## v0.2.7 (2026-12-06)
+
+- fix(port): versus: the tune chosen on the setting screen reaches the other machines' simulation and every plate; the rival panel shows each opponent's power, grade and title
+- feat(port): the game's text is smooth by default above 1360x768 ([window] text = smooth; pixels stays in the settings)
+
 ## v0.2.6 (2026-12-06)
 
 - fix(port): ghost / crown / phantom races from the sub-centre ramps use the game's no-junction courses (264 / 266): from Shinjuku the car no longer drives into the unmodelled C2 tunnel; scripts/port/course_coverage_check.py sweeps every course for driving over empty ground
