@@ -1,3 +1,21 @@
+## v0.2.0 (2026-12-06)
+
+- fix(port): the showdown screen's animation, the menus and settings for the new features, docs
+- fix(port): story: the race music after the front cutscene, the screens' order, and race cut-in portraits placed like the game on the original dump
+- feat(port): the goal effect (the negative-colour flash and pause when you cross the finish line)
+- feat(port): the barriers that close the wrong routes in races
+- fix(port): Linux: render on the GPU when XWayland falls back to software GL (Ubuntu 24.04 GNOME: 13 fps before)
+- feat(port): Back to title and Retire in the pause menu
+- feat(port): menu timers can be turned off ([game] menu_timers, off by default): the menus wait for you
+- feat(port): the launcher says when a new version is out (GitHub release) and keeps a list of saved cards to switch between
+- feat(port): language packs on the original Japanese dump (English pack, self-contained Chinese art pack)
+- feat(port): steering wheels (G29 with pedals and H-shifter) and non-Xbox pads (DualSense) on Windows, macOS and Linux
+- feat(port): a keyboard bindings page (press a key to bind any action) and direct gear keys 1-6 / N
+- feat(port): much more detailed crash reports (registers, code bytes, modules, build ids, recent events, settings, GPU driver) and the Windows minidump sent with them
+- fix(port): the crash at the end of races on Windows (the audio thread read the race's freed sound banks)
+- fix(port): a second car (and more) can be registered without a ticket from the car select's new-car card
+- fix(port): 300 / 360 Hz displays and Wayland desktops present every refresh with vsync auto
+
 ## v0.1.5 (2026-12-06)
 
 - feat(port): a Linux x86-64 build (X11 + OpenGL 4.5, PulseAudio, libcurl), released as wmport-linux-x64-<version>.tar.gz
