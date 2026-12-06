@@ -1,3 +1,11 @@
+## v0.2.3 (2026-12-06)
+
+- fix(port): each car keeps its own driver name (the name typed when it is registered), sent to the server and shown on its plates, like the game; card files store it per car
+- fix(port): controllers that drop out come back without a restart: failed opens are retried, Windows reopens the controllers after a USB change and rescans when an open one disappears (G29 + Moza HGP: the shifter lost after a cutscene)
+- fix(port): Windows: the road closures (keepout arrow walls) and junction signs are drawn (model names were read through a backslash path and never matched)
+- feat(port): V-Sync off ([window] vsync = off, the settings' Off; the port caps the pictures itself, [window] fps_cap); the performance box shows the GPU and the graphics API
+- fix(port): the launcher asks GitHub for the newest release on every start (the last answer only when asking fails), so a release within 6 hours of the last start is shown
+
 ## v0.2.2 (2026-12-06)
 
 - fix(port): the ghost battle VS screen: the cars drive in before the DATA panels appear, like the game
