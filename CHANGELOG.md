@@ -1,3 +1,10 @@
+## v0.2.2 (2026-12-06)
+
+- fix(port): the ghost battle VS screen: the cars drive in before the DATA panels appear, like the game
+- fix(port): ghost battles: the race HUD's rival panel and name tag show the ghost's driver, title and power instead of the player's
+- feat(port): the launcher's text fields work like normal ones: copy / cut / paste / select all / undo (Cmd on macOS, Ctrl elsewhere), caret, mouse selection, paste filtered per field
+- fix(port): wheels: a wheel, a separate shifter and pedals are read together (G29 + Moza HGP); unknown joysticks (a keyboard's joystick interface) are not read; bindings name their device
+
 ## v0.2.1 (2026-12-06)
 
 - fix(port): story cutscenes longer than their car recordings play to the end instead of looping (episode 8's after-race scene)
