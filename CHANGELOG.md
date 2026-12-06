@@ -1,3 +1,7 @@
+## v0.1.2 (2026-12-06)
+
+- fix(package): the Windows zip carries lang/, fonts/ and the input prompt icons
+
 ## v0.1.1 (2026-12-06) — first release
 
 - fix(port): --machine-info without game data exits 1 instead of opening the first start's dialog
