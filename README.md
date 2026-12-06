@@ -10,9 +10,10 @@ Downloads are on the [Releases](../../releases) page; what changed in each one i
 ## The game data is not included
 
 wmport plays from the original game's files: the `W6W10JPN05` folder (`data`, `data_jp`, `Wg6Enma_Release_IDL0.dll`;
-24,441 files, 13.4 GiB). Put it next to the program (or one folder up), or choose it when wmport asks at the first
-start. Every start checks that each file is there with its size; if something is missing wmport lists it and asks for
-another folder instead of starting.
+24,374 files, 12.4 GiB; the original Japanese dump or the English-patched one). Put it next to the program (or one
+folder up), or choose it when wmport asks at the first start. Every start checks that each file is there; if something
+is missing wmport lists it and asks for another folder instead of starting (files of an unknown size, a patch or mod,
+are only reported).
 
 ## Online
 

@@ -1,3 +1,7 @@
+## v0.1.3 (2026-12-06)
+
+- fix(port): the original Japanese dump passes the data check; zh-CN works on it
+
 ## v0.1.2 (2026-12-06)
 
 - fix(package): the Windows zip carries lang/, fonts/ and the input prompt icons
