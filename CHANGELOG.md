@@ -1,3 +1,9 @@
+## v0.1.5 (2026-12-06)
+
+- feat(port): a Linux x86-64 build (X11 + OpenGL 4.5, PulseAudio, libcurl), released as wmport-linux-x64-<version>.tar.gz
+- fix(port): the cars whose files are only in data_jp/car (FC3S, SA22, NA / ND Roadsters, MINI, MA61 ...) load and can be picked
+- feat(port): the blinking lights across the road at the finish line (and the blue ones at Time Attack's section splits)
+
 ## v0.1.4 (2026-12-06)
 
 - feat: crash reports: the port writes a report on a crash and sends it to the server; admin page
