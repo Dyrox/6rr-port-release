@@ -1,3 +1,11 @@
+## v0.2.4 (2026-12-06)
+
+- feat(port): wheel force feedback like the arcade's (Enma's reactive params -> spring centre, stiffness, damper, kicks; SDL3 haptics) and gamepad rumble (motors and triggers), with settings
+- fix(port): the goal's negative picture after the first race (its render target was freed with the race: black screen); gas leaves the new-title screen once its animation is done
+- fix(port): races load the area of their course (start ramp / TA course, like the game) instead of guessing from the start position: the Ikebukuro crown start on the C1 drew Tokyo and left the car over empty ground
+- fix(port): a headless / invisible test run on the player's own wmport.ini stays offline (test runs must name their config to reach a server)
+- fix(port): races use the car's selected meter (CarSetting.meter: Racing(blue) and the other prize meters) instead of always the car's own
+
 ## v0.2.3 (2026-12-06)
 
 - fix(port): each car keeps its own driver name (the name typed when it is registered), sent to the server and shown on its plates, like the game; card files store it per car
