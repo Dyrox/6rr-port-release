@@ -1,3 +1,7 @@
+## v0.2.1 (2026-12-06)
+
+- fix(port): story cutscenes longer than their car recordings play to the end instead of looping (episode 8's after-race scene)
+
 ## v0.2.0 (2026-12-06)
 
 - fix(port): the showdown screen's animation, the menus and settings for the new features, docs
