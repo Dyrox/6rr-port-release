@@ -1,3 +1,7 @@
+## v0.2.6 (2026-12-06)
+
+- fix(port): ghost / crown / phantom races from the sub-centre ramps use the game's no-junction courses (264 / 266): from Shinjuku the car no longer drives into the unmodelled C2 tunnel; scripts/port/course_coverage_check.py sweeps every course for driving over empty ground
+
 ## v0.2.5 (2026-12-06)
 
 - ci(port): compiler caches (ccache / sccache, MSVC /Z7 in CI); artifacts kept 3 days, the symbols as assets of the private repo's release
