@@ -1,3 +1,7 @@
+## v0.2.13 (2026-12-07)
+
+- fix(port): each card car's dress-up parts start from the command line's, not the previous car's / race's: a part taken off (carbon trunk, aero, bonnet, mirror, wing, neon, wheel, GT wing, plate frame) no longer stays until a restart
+
 ## v0.2.12 (2026-12-07)
 
 - fix(port): Windows: no 'Not Responding' ghost window while a race loads (DisableProcessWindowsGhosting): on slow laptops the 5 s ghost swap flickered the screen, the desktop and the taskbar icon
