@@ -1,3 +1,7 @@
+## v0.2.17 (2026-12-07)
+
+- feat(port): self-update: the launcher's Update downloads the newest release for this system, checks its Ed25519-signed manifest (size + SHA-512), replaces this copy (Windows / Linux file by file, macOS the .app), relaunches; the old files stay until the new version runs 5 s and come back after two failed starts
+
 ## v0.2.16 (2026-12-07)
 
 - feat(port): the ghost rival list shows each ghost's own car (car_Icon.MED, 400x400, one every 2 frames as the exe's CarRenderingTexture) instead of the LMD's one placeholder R34 on every card
