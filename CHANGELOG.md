@@ -1,3 +1,10 @@
+## v0.2.12 (2026-12-07)
+
+- fix(port): Windows: no 'Not Responding' ghost window while a race loads (DisableProcessWindowsGhosting): on slow laptops the 5 s ghost swap flickered the screen, the desktop and the taskbar icon
+- fix(port): the registered region is the car's (InfoCar text 4: Car.region_id / country, else the cabinet's; B075_1 prefecture or B075_3 country code, sub_1407217B0 / sub_1406A3850) instead of the stand-in ARG on the car data pages, ghost list, B071_8, B071_10, versus intro, ghost record and the rival mark; the number plate's place is the same field (sub_1406E5010); new [game] region setting (GAME tab Region: auto = the system's country, JP-01..JP-47, ARG..VNM, OCR) for the offline card and the cars made here
+- fix(port): the EngineBlow and Orbis flash hooks of replay.cpp / replay.h that 7431e6b8 left out (their index entries were overwritten while the falling-leaves files were staged); 7431e6b8 also carries the cherry petals, fallen leaves and tyre leaves (falling_fx, tire_leaves)
+- feat(port): the speed camera's flash (effect::common::Orbis sub_14015FAB0: a Time Attack's Check OK lights the screen red, Turnpike white at night, none at Hakone / Kobe / Hiroshima, x 0.8 a frame; WM_ORBIS_FLASH=off) and the blown engine's smoke (EngineBlow sub_140180930: the story rival's EventLast Blow, SInfoCarEffect +0x3C, and event scene POST_EFFECT 8, from the mufflers for the rest of the race; WM_ENGINE_BLOW=off); docs: HeadLightProj is the night HLT shaders, AuraMask / AuraEffect draw nothing (uPSDistortionAmouont is never set)
+
 ## v0.2.11 (2026-12-07)
 
 - feat(port): the new-car model select's secret cars: the exe's 14 shift-lever commands (get_manufacturer_cars dword 1 / 2..31, secret_command_step 0x1402F6420) switch the slot to its hidden car (Subaru R2, HiAces, Pajero ...), SE 62; the lever from an H-shifter, the keyboard's gear keys 1..6 or a gamepad's right stick; scripts/port/secret_car_check.py
