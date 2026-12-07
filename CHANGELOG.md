@@ -1,3 +1,7 @@
+## v0.2.16 (2026-12-07)
+
+- feat(port): the ghost rival list shows each ghost's own car (car_Icon.MED, 400x400, one every 2 frames as the exe's CarRenderingTexture) instead of the LMD's one placeholder R34 on every card
+
 ## v0.2.15 (2026-12-07)
 
 - fix(port): the FD3S buzzes at high revs again (RX7_REV): the exe's no-buzz exception is CAR_ID 9 (PLC_JCESE, the Cosmo), not ECarType 9 (the FD3S)
