@@ -1,3 +1,7 @@
+## v0.2.18 (2026-12-07)
+
+- fix(port): story cut-scenes: a POST_EFFECT colour fade shows only on the frames its seed covers (015B / 080B / 092B kept a 50% tint for 200-450 frames); CAR_VISIBLE hides its car (098's rear scene drew two cars in one place); --event-scene and a sweep of all 144 scenes
+
 ## v0.2.17 (2026-12-07)
 
 - feat(port): self-update: the launcher's Update downloads the newest release for this system, checks its Ed25519-signed manifest (size + SHA-512), replaces this copy (Windows / Linux file by file, macOS the .app), relaunches; the old files stay until the new version runs 5 s and come back after two failed starts
