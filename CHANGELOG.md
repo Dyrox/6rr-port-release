@@ -1,3 +1,18 @@
+## v0.2.10 (2026-12-07)
+
+- feat(lang): zh-CN art: ghost battle (mode / level / course / rival select, loading, VS, crown, trophy, stamps, dress-up, OCM, VS overseas ghost, bingo, Koshien, tutorials, ghost race results, OCM titles and name plates, crown / dress-up / expedition menu textures)
+- fix(port): the pause menu's 'where you are' says 'In a race' (比赛中), not the ghost menu's Race button (开始比赛)
+- feat(lang): zh-CN: the 26 msgdb texts the English patch had emptied or changed (tune-up lines, story synopsis, terminal labels, days left): 100% on both dumps
+- feat(lang): zh-CN art: entry (card entry messages, car select cards and tags, car data pages: driving style, meters, AT / MT, stickers, notice tag; new car, DATA / INFO tabs, gold banners, name entry keys, scrap card / transfer explanations), attract (card bar, status icons, title notes, crown view), continue (card out / save, copy car panels, insert coin), cmn (network error, connecting, ghost battle messages, assist off, setting's 马力)
+- feat(lang): zh-CN text: the 144 dress-up part names and the level text (レベル１..９) the English patch turned into English (src = the patched text, src_ja = the original's), coverage.py counts the original dump's Japanese too; pause menu / back-to-title / retire strings in port.json
+- fix(port): the VS titles' car ids and the car display's roll-cage test take the CAR_ID (car_id_of_visual), not the VisualModelID: the 13 newer cars now match the exe's CAR_ID tables (Porsche / Fairlady Z / Supra / Skyline / BMW combination titles), and the M4 (VisualModelID 149) no longer always shows the roll cage
+- feat(port): Import Language Pack... in the settings' GAME tab: the system's file dialog (macOS sheet, Windows IFileOpenDialog on its own thread, Linux zenity / kdialog) picks a pack's .zip, checked (a zip, a language pack's pack.json, made for this original dump), copied into ~/.wmport/packs replacing the older pack of the language (.bak until done), unpacked and checked on a thread, in use from the next screen when it is the language's; the Language row says which packs are installed; WM_TEST_OPEN_FILE and menu_controls_check.py pack_import
+- fix(port): the car's own race meter and NA boost go by the CAR_ID, not the VisualModelID (exe InfoCar::database_to_local: +220 = the car table row of Car.visual_model; the 13 newer cars differ, so the 991 Turbo S got the Fairlady Z S130's METER_NORMAL_D134 and 930 / 964 / 991 / A90 read as NA); the tune-up's stock horsepower and parts icon likewise
+- feat(lang): zh-CN art: versus, race HUD and shared screens (ramp signs, versus course loading, challenger / please wait / VS / promotion / motif, intrusion and trial versus messages and watermark, TA results, versus medals and fork, story / ghost ADVANTAGE, Kitami ride-along, boot notices, plate get)
+- fix(lang): zh-CN art: the story tips' 早朝 is 早晨 like the time zone select
+- feat(lang): zh-CN art: story mode (rival portrait card names, the 100 episode tips start lines and quotes, difficulty badges, tutorial, streak / loading, tuner name plates, tuning results, BGM / meter / ticket screens, continue ticket panel)
+- feat(lang): zh-CN art: events, time attack, level-up (story finish / cut-in lines, titles, TA course cards and tutorial, event mode messages, attract rankings)
+
 ## v0.2.9 (2026-12-07)
 
 - fix(port): the cars' own rims are drawn at their own size (exe sub_1400DBE00: no inch scale on the stock wheel when front and rear match), after-market wheels get the size-up tyres and scales, each wheel its own tyre; the web glTF export likewise
