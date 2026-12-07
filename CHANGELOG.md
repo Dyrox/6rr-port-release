@@ -1,3 +1,7 @@
+## v0.2.15 (2026-12-07)
+
+- fix(port): the FD3S buzzes at high revs again (RX7_REV): the exe's no-buzz exception is CAR_ID 9 (PLC_JCESE, the Cosmo), not ECarType 9 (the FD3S)
+
 ## v0.2.14 (2026-12-07)
 
 - fix(port): the story tips screen names the song the race will play (the episode table's or B021_1's), not always 22.Glare
