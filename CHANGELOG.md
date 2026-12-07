@@ -1,3 +1,9 @@
+## v0.2.9 (2026-12-07)
+
+- fix(port): the cars' own rims are drawn at their own size (exe sub_1400DBE00: no inch scale on the stock wheel when front and rear match), after-market wheels get the size-up tyres and scales, each wheel its own tyre; the web glTF export likewise
+- fix(port): versus: the time zone / music (B091_5) and setting (B021_2) screens count down with [game] menu_timers = off too (they are shared with the other machines; off held both until a key)
+- feat(port): LAN versus in the settings screen (SYSTEM: LAN Versus on / off, machine number, group, the other PCs' addresses and this PC's own, network interface, UDP port, multicast, firewall hint, the link in use now); text rows edit in place; [versus] written back, off removes node; from the next start
+
 ## v0.2.8 (2026-12-07)
 
 - fix(port): the ghost battle menus play their theme (BGM 2, crown / OCM included), versus plays BATTLE (4) on entry and when challenged, ENTRY again when the winner goes back
