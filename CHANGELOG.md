@@ -1,3 +1,7 @@
+## v0.2.8 (2026-12-07)
+
+- fix(port): the ghost battle menus play their theme (BGM 2, crown / OCM included), versus plays BATTLE (4) on entry and when challenged, ENTRY again when the winner goes back
+
 ## v0.2.7 (2026-12-06)
 
 - fix(port): versus: the tune chosen on the setting screen reaches the other machines' simulation and every plate; the rival panel shows each opponent's power, grade and title
