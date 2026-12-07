@@ -1,3 +1,8 @@
+## v0.2.11 (2026-12-07)
+
+- feat(port): the new-car model select's secret cars: the exe's 14 shift-lever commands (get_manufacturer_cars dword 1 / 2..31, secret_command_step 0x1402F6420) switch the slot to its hidden car (Subaru R2, HiAces, Pajero ...), SE 62; the lever from an H-shifter, the keyboard's gear keys 1..6 or a gamepad's right stick; scripts/port/secret_car_check.py
+- fix(port): the cars without dress-up (sub_1400C3820: NSX NA1 / NA2, NC1, R35s, M4 ...) draw their stock parts whatever the card says: the NA1's .mdl has only aero_N / bonnet_N, so an aero kit or bonnet left it with no bodywork; the dress-up awards skip them as sub_1406F0D20; scripts/port/dressup_models_check.py
+
 ## v0.2.10 (2026-12-07)
 
 - feat(lang): zh-CN art: ghost battle (mode / level / course / rival select, loading, VS, crown, trophy, stamps, dress-up, OCM, VS overseas ghost, bingo, Koshien, tutorials, ghost race results, OCM titles and name plates, crown / dress-up / expedition menu textures)
