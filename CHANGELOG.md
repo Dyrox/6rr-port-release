@@ -1,3 +1,7 @@
+## v0.2.14 (2026-12-07)
+
+- fix(port): the story tips screen names the song the race will play (the episode table's or B021_1's), not always 22.Glare
+
 ## v0.2.13 (2026-12-07)
 
 - fix(port): each card car's dress-up parts start from the command line's, not the previous car's / race's: a part taken off (carbon trunk, aero, bonnet, mirror, wing, neon, wheel, GT wing, plate frame) no longer stays until a restart
