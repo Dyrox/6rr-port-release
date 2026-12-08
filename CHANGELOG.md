@@ -1,3 +1,10 @@
+## v0.2.23 (2026-12-08)
+
+- test(port): WM_PREMAKE_BUDGET sets the race preload's per-frame GPU budget (a tiny one makes the windowed hand-over wait: 301 frames on Tokyo TA, pictures at 17 ms meanwhile)
+- perf(port): the race loads while its loading screen plays: race_preload prefetches the car(s), the stage's COMMON, the start sections (race_sections.inc), keepout, gimmicks, zones and the sound banks at B081_3 / B071_9 / B091_6 / the story tips; their textures and buffers are made a few ms a frame under GpuKeep and adopted by the race's arena; a windowed hand-over waits (frames go on) until they are made; zones parsed once, gimmick copies share buffers, event_scene_span reads only the EES headers (Tokyo TA white frame 620 -> 78 ms on the Mac)
+- fix(port): story event scenes play their FLASH movies (088B's whole pre-race scene, the RearEvent flashbacks were black under the road), SLOW speeds, the exe's course (the race's area, A_STORY for the 13 flag-2 RearEvents), the race's car per CarData slot (rival tracks were drawn as the player's car in 16 scenes) and go on past a car track's end
+- fix(port): B073_2_1 dress-up select: View cycles the colour chips of a part with several (chip_select00 from get_sel_color_num00, as the exe's sub_140426B10), the shown car takes the chosen colour and the part goes on in it (wheel_color / plate_frame_color); the handle resets the chip, Refuse to change resets the colour
+
 ## v0.2.22 (2026-12-08)
 
 - fix(port): menu cars no longer draw the lit head / tail lamp parts (LIGHT, RUN: the exe shows them only with CarDisp +1280 / +1281 = +1512, off in the menus), so a pop-up car's lamps stop glowing through its closed lids; the new car screen's logo cache is kept out of the race's GPU arena (the model select's large logo turned black after a later race)
