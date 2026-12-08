@@ -1,3 +1,7 @@
+## v0.2.24 (2026-12-08)
+
+- fix(port): the ghost list's car icons (B071_3_3) are drawn at the aspect the exe gives them, 1.0 for the 400 x 400 picture (the setup's +52, CarRenderingTexture +40), not the default 1360 / 768: every car was squeezed to 56 % of its width
+
 ## v0.2.23 (2026-12-08)
 
 - test(port): WM_PREMAKE_BUDGET sets the race preload's per-frame GPU budget (a tiny one makes the windowed hand-over wait: 301 frames on Tokyo TA, pictures at 17 ms meanwhile)
