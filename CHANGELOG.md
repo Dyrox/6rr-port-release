@@ -1,3 +1,8 @@
+## v0.2.19 (2026-12-08)
+
+- feat(port): heartbeat every 60 s to the configured server (version, launcher / menu / race / idle, the card while one is in) on its own thread; off in test windows unless WM_HEARTBEAT=1, [network] heartbeat = off to stop it
+- feat(port): story cut-scenes' colour filters: POST_EFFECT types 1..4 (Grayscale, Sepia, Nega, Warp radial blur) over the 3D picture as the title scene manager's shaders (18 scenes; 015B's sepia flashback, 014's negative)
+
 ## v0.2.18 (2026-12-07)
 
 - fix(port): story cut-scenes: a POST_EFFECT colour fade shows only on the frames its seed covers (015B / 080B / 092B kept a 50% tint for 200-450 frames); CAR_VISIBLE hides its car (098's rear scene drew two cars in one place); --event-scene and a sweep of all 144 scenes
