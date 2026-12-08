@@ -1,3 +1,7 @@
+## v0.2.22 (2026-12-08)
+
+- fix(port): menu cars no longer draw the lit head / tail lamp parts (LIGHT, RUN: the exe shows them only with CarDisp +1280 / +1281 = +1512, off in the menus), so a pop-up car's lamps stop glowing through its closed lids; the new car screen's logo cache is kept out of the race's GPU arena (the model select's large logo turned black after a later race)
+
 ## v0.2.21 (2026-12-08)
 
 - fix(port): ghost battle in Hiroshima: the ghost ramp table now has GID_RAMP 37 / 38 (Hs_Shinonome / Hs_Ujina); a Hiroshima search fell back to ramp 0 and listed and raced C1; the crown list gets Hiroshima too; ghost_session_check part J
