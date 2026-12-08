@@ -1,3 +1,9 @@
+## v0.2.28 (2026-12-08)
+
+- feat(port): story cut-scenes shake the camera on CAM_SHAKE and step their effects at the SLOW speed
+- fix(port): a controller's shift buttons in the story's B FrontEvent move the lever the B half starts with (as the keyboard's do); the ghost's race log line shows its GT wing
+- fix(port): GT wings and Koshien / championship / opponent / challenger ghosts' dress-up go through the server: Car.gt_wing (15) written and read as the exe does (sub_1406EA620 case 12 / sub_1406E5010: pillar = 2 (height - 1) + side, colour = 2 main_wing_color + material) with wing 0xFFFFFFFF (it went out as 0, the aero kit's wing); the website's GTWing mapping (a guess) is the game's, end plates 1..4; the default GT wing is the exe's (OUT, M, F1, E1, colour 14); a wing takes the GT wing off
+
 ## v0.2.27 (2026-12-08)
 
 - fix(port): ghosts are drawn as their own cars: the search reads the ghost Car's dress-up (custom colour, neon, wing, wheel and colour, aero, bonnet, mirror, trunk, plate frame), B071_8 shows it (it showed the player's own parts on the ghost's model) and the race loads it in the ghost's slot (it drew the model stock)
