@@ -1,3 +1,7 @@
+## v0.2.21 (2026-12-08)
+
+- fix(port): ghost battle in Hiroshima: the ghost ramp table now has GID_RAMP 37 / 38 (Hs_Shinonome / Hs_Ujina); a Hiroshima search fell back to ramp 0 and listed and raced C1; the crown list gets Hiroshima too; ghost_session_check part J
+
 ## v0.2.20 (2026-12-08)
 
 - fix(port): B051_13_1 (challenge other racers?) fills its DATA panel with the waiting cabinets' names, car status and small logos (one to three plates) instead of the document's placeholder Corvette ZR1; the attract's B041_8 rivals now carry title and status too
