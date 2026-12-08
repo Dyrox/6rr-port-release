@@ -1,3 +1,7 @@
+## v0.2.26 (2026-12-08)
+
+- fix(port): event_scene.cpp includes <cmath> (std::floor; the Linux GCC build of v0.2.25 failed)
+
 ## v0.2.25 (2026-12-08)
 
 - fix(port): story cut-scenes under a SLOW seed draw the scene's fractional frame as the exe does (sub_1401F4020: body and wheel rotations slerped, translations lerped, the roll angle and rim speed rules; the shot of int(frame) at its fractional progress, no blend across a cut) and step every seed each game frame with the float frame, instead of repeating whole frames
