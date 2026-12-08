@@ -1,3 +1,8 @@
+## v0.2.27 (2026-12-08)
+
+- fix(port): ghosts are drawn as their own cars: the search reads the ghost Car's dress-up (custom colour, neon, wing, wheel and colour, aero, bonnet, mirror, trunk, plate frame), B071_8 shows it (it showed the player's own parts on the ghost's model) and the race loads it in the ghost's slot (it drew the model stock)
+- feat(port): Engine and Car Effects volume sliders on the settings' AUDIO page ([sound] engine / car_se, live): every car's engine voices, and the player car's tyres, brakes, wall, crashes, valve, backfire and RX7_REV; 100 % = the exe's mix, byte-identical; menu_controls_check audio_levels
+
 ## v0.2.26 (2026-12-08)
 
 - fix(port): event_scene.cpp includes <cmath> (std::floor; the Linux GCC build of v0.2.25 failed)
