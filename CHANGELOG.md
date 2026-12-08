@@ -1,3 +1,7 @@
+## v0.2.20 (2026-12-08)
+
+- fix(port): B051_13_1 (challenge other racers?) fills its DATA panel with the waiting cabinets' names, car status and small logos (one to three plates) instead of the document's placeholder Corvette ZR1; the attract's B041_8 rivals now carry title and status too
+
 ## v0.2.19 (2026-12-08)
 
 - feat(port): heartbeat every 60 s to the configured server (version, launcher / menu / race / idle, the card while one is in) on its own thread; off in test windows unless WM_HEARTBEAT=1, [network] heartbeat = off to stop it
