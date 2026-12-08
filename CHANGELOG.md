@@ -1,3 +1,9 @@
+## v0.2.25 (2026-12-08)
+
+- fix(port): story cut-scenes under a SLOW seed draw the scene's fractional frame as the exe does (sub_1401F4020: body and wheel rotations slerped, translations lerped, the roll angle and rim speed rules; the shot of int(frame) at its fractional progress, no blend across a cut) and step every seed each game frame with the float frame, instead of repeating whole frames
+- fix(port): a manual car's story B half starts in the gear the A half was suspended in, not 2nd: the lever is carried over the hand-over and its FrontEvent (the exe's lever is the cabinet's, read every frame, never reset)
+- test(port): the test autopilot's shift=0 leaves a manual car's lever to the driver; headless --flow-input gear1..gear6 in a race put the lever in, as the keyboard's gear keys
+
 ## v0.2.24 (2026-12-08)
 
 - fix(port): the ghost list's car icons (B071_3_3) are drawn at the aspect the exe gives them, 1.0 for the 400 x 400 picture (the setup's +52, CarRenderingTexture +40), not the default 1360 / 768: every car was squeezed to 56 % of its width
