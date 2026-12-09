@@ -1,5 +1,11 @@
 # wmport — Wangan Midnight Maximum Tune 6RR on Windows, macOS and Linux
 
+> **wmport is 100% free** — the program, its updates and the online server cost nothing, and nobody is allowed to
+> sell it. If you paid anyone for it, you were scammed: ask for your money back and report the seller. This page is
+> the only official download.
+> **本软件完全免费**：wmport 本体、更新和联网服务器全部免费，任何人都无权出售；如果你为它付了钱，你被骗了。官方下载只有这个页面。
+> **このソフトは完全無料です**：本体・アップデート・オンラインサーバーはすべて無料で、販売は認められていません。お金を払った場合は詐欺です。
+
 Downloads are on the [Releases](../../releases) page; what changed in each one is in [CHANGELOG.md](CHANGELOG.md).
 
 - **Windows** 10 / 11, x64: `wmport-win64-<version>.zip` — unzip anywhere and start `wmport.exe`. Windows SmartScreen may

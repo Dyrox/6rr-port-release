@@ -1,3 +1,8 @@
+## v0.2.33 (2026-12-09)
+
+- feat(port): a "this software is 100% free" splash at every start, and the line on the launcher
+- fix(port): ghost battle Recommend searches a random run area, as the exe does
+
 ## v0.2.32 (2026-12-09)
 
 - fix(server,port): Bingo by the day; a card with its 3 lines is done until the next day
