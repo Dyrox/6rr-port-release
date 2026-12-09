@@ -1,3 +1,7 @@
+## v0.2.34 (2026-12-09)
+
+- feat(port): offline ghost battles list the game's default ghosts; the list's level is the ghost level
+
 ## v0.2.33 (2026-12-09)
 
 - feat(port): a "this software is 100% free" splash at every start, and the line on the launcher
