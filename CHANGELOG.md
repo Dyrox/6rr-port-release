@@ -1,3 +1,12 @@
+## v0.2.32 (2026-12-09)
+
+- fix(server,port): Bingo by the day; a card with its 3 lines is done until the next day
+- fix(port): versus without the catch-up boost when every player holds the brake on the time zone screen (真剣勝負)
+- fix(port): the exe's dress-up points for crown, appointment, event-final and expedition races
+- feat(port): log "wmport: quitting" when the normal exit begins
+- fix(server,port): a crown picked and left can be picked again at once
+- fix(port): Linux exits cleanly when the display server closes the window
+
 ## v0.2.31 (2026-12-09)
 
 - feat(port): draw the custom name plate in the race HUD and the custom frame in the VS intros
