@@ -1,3 +1,8 @@
+## v0.2.29 (2026-12-09)
+
+- fix(port): ghost battles show the race's course: the rival list's COURSE panel follows the cursor's ghost (SetBGParam parts_select00; it said C1 Area over Hiroshima ghosts), B021_2 has the ghost race's branch (mode 1, the run area's flash course, the start ramp's texts; it showed the story's Yokohama episode); offline the free search's area with no card ghost races the DLL's target from that area (it raced the card's first ghost, wherever it ran)
+- fix(port): the car select's background picture has all five cars (it took four: the fifth car's large preview was empty)
+
 ## v0.2.28 (2026-12-08)
 
 - feat(port): story cut-scenes shake the camera on CAM_SHAKE and step their effects at the SLOW speed
