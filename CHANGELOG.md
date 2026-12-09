@@ -1,3 +1,7 @@
+## v0.2.31 (2026-12-09)
+
+- feat(port): draw the custom name plate in the race HUD and the custom frame in the VS intros
+
 ## v0.2.30 (2026-12-09)
 
 - fix(port): keep the name plate, terminal background and custom frame instead of sending 0
