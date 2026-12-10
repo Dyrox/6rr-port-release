@@ -1,3 +1,7 @@
+## v0.2.35 (2026-12-10)
+
+- fix(port): the neon is no longer cut by raised road pieces (pulled 6 cm towards the eye along the rays, WM_NEON_PULL); story rivals keep their own rims in cut-scenes (WM_RIM_SHARE defaults to off)
+
 ## v0.2.34 (2026-12-09)
 
 - feat(port): offline ghost battles list the game's default ghosts; the list's level is the ghost level
