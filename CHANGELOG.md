@@ -1,3 +1,7 @@
+## v0.2.37 (2026-12-10)
+
+- feat(port): the "Ride with Kitami" panel under the meter in the story episodes he rides along (4, 5, 9, 10, 30), red while he talks
+
 ## v0.2.36 (2026-12-10)
 
 - fix(port): the neon is pulled 20 cm towards the eye (was 6 cm): on Fukuoka's concrete slabs the plane sits a few cm under the drawn road
