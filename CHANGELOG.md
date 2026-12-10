@@ -1,3 +1,7 @@
+## v0.2.36 (2026-12-10)
+
+- fix(port): the neon is pulled 20 cm towards the eye (was 6 cm): on Fukuoka's concrete slabs the plane sits a few cm under the drawn road
+
 ## v0.2.35 (2026-12-10)
 
 - fix(port): the neon is no longer cut by raised road pieces (pulled 6 cm towards the eye along the rays, WM_NEON_PULL); story rivals keep their own rims in cut-scenes (WM_RIM_SHARE defaults to off)
