@@ -1,3 +1,16 @@
+## v1.0.1 (2026-12-15)
+
+Fixes for what you reported after 1.0. Thanks!
+
+**Online Versus**
+- The attract screen and the title now show the linked cabinets ("4 cars in linked play", "1P to 4P play available") instead of always "1P play available"
+- With 4 players, two cars no longer share one grid slot when the 3rd and 4th player join a little late
+- To start a versus in a room: one player plays with challengers accepted (choose Accept), the others touch their card and answer YES to the challenge. Both screens start on Refuse / NO, as on the cabinet
+
+**Terminal dress-up**
+- The wing page has the cabinet's third button again, "Original shape": put the car's stock wing back on (also from a GT wing). "No mods" removes the wing
+- Part pictures no longer turn into blank orange squares when you open the terminal a second time
+
 ## v1.0.0 (2026-12-15)
 
 **wmport 1.0: the biggest update so far.** The arcade's terminal, the Online Versus lobby and mods are now in the game, and every port screen has a new look.
