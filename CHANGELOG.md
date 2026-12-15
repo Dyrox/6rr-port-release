@@ -1,3 +1,38 @@
+## v1.0.0 (2026-12-15)
+
+**wmport 1.0: the biggest update so far.** The arcade's terminal, the Online Versus lobby and mods are now in the game, and every port screen has a new look.
+
+**The terminal is in the game.** The arcade's terminal, rebuilt: pick TERMINAL on the mode select.
+- My Garage: car data, the settings editors, dress-up with the 3D turntable, name plates, photo mode
+- Items: accept items and car tickets (a ticket becomes a new car), plus the scratch card
+- Events: OCM rankings, the hall of fame, Koshien, the news line
+- Works online and offline. The website's offline terminal is gone.
+
+**Online Versus lobby in the game.** Make or join rooms from the pause menu or the launcher, by list or room code. Games now also try a direct connection next to the relay, for lower lag.
+
+**Mods.**
+- Replace files with plain PNG / WAV / OGG, data patches, Lua 5.4 scripts
+- A Mods page with per-mod settings
+- Modder tools (`--mod-tool`, Ctrl+F9 file finder) and five example mods; guide in `modding/guide/`
+- Gameplay mods: results are not uploaded, and Online Versus only with players who have the same mods (the launcher says so)
+
+**A new look** for the launcher, settings, pause menu, key / controller / wheel pages, the lobby and the Mods page.
+
+**Easier to play**
+- Hold a direction to keep moving through lists
+- Esc / B goes back wherever there is a back; elsewhere it opens the pause menu
+- Hold Enter / A to fast-forward the screens after a race
+- Terminal dress-up: Q/E turn, R/F tilt, Tab or LB/RB tabs, Z/X or LT/RT pages, 1–5 categories, right stick and mouse drag turn the car; a new focus ring
+- Launcher: it's clearer what Enter will do
+
+**Fixes**
+- Story mode's 2nd round onwards now uses the arcade's harder rivals and traffic (it always played as round 1)
+- The camera stays at the finish line after the goal, as on the cabinet
+- Night water reflections in replays
+- Mode select: SETTINGS / TERMINAL no longer animate TIME ATTACK
+- Sharper Chinese text at high resolutions
+- Story rivals' wheels, the time zone strip after RANDOM, the pause menu's closing press no longer reaches the screen below, and more
+
 ## v0.2.37 (2026-12-10)
 
 - feat(port): the "Ride with Kitami" panel under the meter in the story episodes he rides along (4, 5, 9, 10, 30), red while he talks
