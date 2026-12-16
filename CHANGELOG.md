@@ -1,3 +1,16 @@
+## v1.0.2 (2026-12-16)
+
+More fixes for what you reported. Thanks!
+
+**Crowns and ghosts**
+- Another player's crown car is no longer labelled as your own ghost. Your own ghosts are marked as yours; other players' crown cars are marked as rivals, as on the cabinet
+- The stamp screen after a ghost battle shows the challenger's real car logo instead of always the Corvette ZR1
+- If uploading a crown ghost fails on a slow connection, the game now tries again (up to 3 times), so a new crown keeps its own ghost run
+
+**Terminal**
+- The terminal plays its own music (TER_01B) and goes back to the menu music when you leave
+- Window sticker and name keyboards: only one page button (カナ / ＡＢＣ / …) lights up at a time, and the keys follow it
+
 ## v1.0.1 (2026-12-15)
 
 Fixes for what you reported after 1.0. Thanks!
