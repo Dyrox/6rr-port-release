@@ -1,3 +1,10 @@
+## v1.0.4 (2026-12-19)
+
+**Ghost Battle**
+- "YOUR LEVEL" is back. On the level select it now marks your car's real level, which goes by horsepower class (Level 8 = 815 HP, Level 10 = 840 HP). Before, cars with a high class rank had no "YOUR LEVEL" at all.
+- The opponent list shows "YOUR LEVEL" again over ghosts at your level. In 1.0.2 it was almost never shown.
+- Your car's ghost level is now saved by horsepower too, so searching by level finds opponents at the right level. Cars on the server are updated the next time they are saved.
+
 ## v1.0.3 (2026-12-19)
 
 **LAN Versus (same network, no server)**
