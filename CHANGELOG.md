@@ -1,3 +1,18 @@
+## v1.0.3 (2026-12-19)
+
+**LAN Versus (same network, no server)**
+
+LAN Versus doesn't use rooms. Rooms are only for Online Versus, and while you are in a room your LAN settings are not used. To play on your own network:
+1. On every PC: Settings → SYSTEM → LAN Versus On. Give each PC a different Machine Number (0, 1, …) and the same Group.
+2. Under Other PCs' Addresses, type the other PCs' addresses. "This PC's Address" shows yours. This is needed on most home Wi-Fi, and on any PC with Radmin VPN, Hamachi, ZeroTier, Tailscale or WSL / Hyper-V installed.
+3. Restart the game. "Link Now" should say it hears the other PC.
+4. One player accepts challenges after the car data (press right to Accept VS, then gas). The other touches their card and answers YES (press right, then gas).
+
+Fixes:
+- An old `relay =` / `room =` line in wmport.ini (from the website rooms before 1.0) no longer blocks LAN Versus. The game falls back to your LAN settings and logs a line telling you to delete the old lines.
+- Windows: an address in the list for a PC that isn't running the game no longer slows down receiving from the others.
+- macOS: the app now explains why it asks for Local Network access. Allow it, or LAN Versus can't reach the other PCs. After an update, check System Settings → Privacy & Security → Local Network again.
+
 ## v1.0.2 (2026-12-16)
 
 More fixes for what you reported. Thanks!
